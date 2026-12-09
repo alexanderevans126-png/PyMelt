@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use PyMelt in your research, please cite this software."
+title: "PyMelt: Optical Melting and Thermodynamic Analysis of Nucleic Acids"
+type: software
+authors:
+  - family-names: "Evans"
+    given-names: "Alexander"
+    orcid: "https://orcid.org/my-orcid?orcid=0009-0005-2802-2126"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: GPL-3.0-only
+repository-code: "https://github.com/alexanderevans126-png/PyMelt"
+keywords:
+  - nucleic acids
+  - optical melting
+  - thermodynamics
+  - RNA
+  - DNA
+  - biophysics
+  - curve fitting
