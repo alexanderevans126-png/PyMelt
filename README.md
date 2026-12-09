@@ -20,10 +20,15 @@ Standalone applications are available on the [GitHub Releases page](../../releas
 | --- | --- | --- |
 | Windows | `PyMelt.exe` | Windows 64-bit build |
 | macOS | `PyMelt_macOS_ARM64.zip` | Apple Silicon (M-series) Macs |
+| Linux | `PyMelt_Linux_x86_64.tar.gz` | Linux Ubuntu 22.04 |
 
 **Windows:** Download the executable from the releases and double-click it to launch PyMelt.
 
 **macOS:** Download and extract the ZIP archive, then open `PyMelt.app`. The ARM64 build is intended for Apple Silicon Macs, not Intel Macs.
+
+**Linux (x86-64)** Download PyMelt_Linux_x86_64.tar.gz from the Releases page. Extract the archive: tar -xzf PyMelt_Linux_x86_64.tar.gz Make the application executable, if necessary: chmod +x PyMelt Launch PyMelt: ./PyMelt
+
+A separate Python installation is not required. A compatible Linux distribution and graphical desktop environment are required.
 
 Python, Spyder, and Anaconda are not required to run the standalone applications. Unsigned applications may trigger operating system security warnings. Only run software obtained from a trusted source.
 
