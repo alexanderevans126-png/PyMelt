@@ -122,4 +122,14 @@ When reporting results obtained using PyMelt, please identify the software versi
 
 ## License
 
-See the repository's license information for applicable terms of use and redistribution.
+PyMelt is free and open-source software licensed under the
+GNU General Public License v3.0 (GPL-3.0).
+
+Users are free to use, modify, and redistribute this software
+in accordance with the terms of the license.
+
+PyMelt is provided without warranty.
+
+See the [LICENSE](LICENSE) file for the full license terms.
+
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)

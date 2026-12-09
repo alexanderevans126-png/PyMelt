@@ -1,6 +1,21 @@
-# -*- coding: utf-8 -*-
+'''PyMelt'''
+
+# Optical melting and thermodynamic analysis of nucleic acids.
+#
+# Copyright (C) 2026 Alexander Evans
+#
+# SPDX-License-Identifier: GPL-3.0-only
+#
+# This program is free software distributed under the terms
+# of the GNU General Public License version 3.
+#
+# This program is distributed WITHOUT ANY WARRANTY.
+# See the LICENSE file for more details.
+#
+# https://www.gnu.org/licenses/gpl-3.0.html
+
 """
-Created on Wed Jun  3 11:19:15 2026
+Created on 11:19:15 Wed Jun 3, 2026 
 
 @author: ALE
 """
