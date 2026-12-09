@@ -1,0 +1,37 @@
+EVANSPYMELT — INSTRUCTIONS FOR USE
+================================================
+
+OVERVIEW
+EvansPyMelt analyzes optical melting curves from nucleic-acid samples. It imports raw optical melting data and allows each sample to have its own temperature range, and fits the data in that temperature range to a selected thermodynamic model. Review all settings and fitted curves before using reported values for scientific interpretation.
+
+1. START THE PROGRAM
+The program requires the Python packages: numpy, pandas, scipy, matplotlib, and tkinter. The main window contains Inputs and Outputs sections. Inside Inputs, use General settings, Temperature ranges, and Instructions for Use.
+
+2. IMPORT MELTING DATA
+In Inputs > General settings, click Browse beside Input CSV. Select a compatible .csv or .prn file; multiple individual .txt files can also be selected. .prn or .txt files are then converted into a standard CSV format. EvansPyMelt expects temperature and absorbance columns in pairs such as: Cell1Temp, Cell1Abs, Cell2Temp, Cell2Abs, etc. For an unlabeled legacy PRN, the importer attempts to recognize alternating temperature/absorbance columns or a shared temperature column. Verify the resulting cell assignments.
+
+3. SCAN CELLS AND CHOOSE TEMPERATURE RANGES
+Click Read cells from CSV to detect samples and display their plots in the temperature ranges tab. Each detected cell has an absorbance-versus-temperature plot and individual Start/End controls. Move the handles or type start and end temperatures; the dashed vertical lines indicate the boundaries. Only measurements inside the selected range are used for each sample fit. Check that both low- and high-temperature baseline regions remain sufficiently represented. The blank is used for subtraction and is not normally analyzed as a sample.
+
+4. ENTER BLANK CELL NUMBER, MODEL, AND SEQUENCE INFORMATION
+Select hairpin, self_complementary, or nonself_complementary, and choose DNA or RNA. Enter Sequence 1. For a nonself_complementary duplex, also enter Sequence 2. Verify the optical path length. The calculations use thermodynamic parameters for the FORMATION direction; negative enthalpy and entropy values are normally expected for favorable folding/duplex formation under the implemented model. Check that the proposed blank cell is correct. The blank is typically the last detected cell by default; do not assume this is always correct. The Cells to analyze field lists the selected samples. Do not include the blank among the cells to analyze when blank subtraction is enabled.
+
+5. REVIEW INITIAL GUESSES
+Under General settings, review the initial dH (kcal/mol) and initial dS (cal/mol/K). These are starting values for the optimizer, not fixed results. Some options are configured as code constants in the current version. Keep a record of your chosen model and concentration assumptions.
+
+6. RUN ANALYSIS
+Click Run Analysis. The software fits the selected samples and writes output files to the chosen output folder (or the program's default output folder when none is specified). A sample may fail while other samples continue; review the Run log for errors, numerical problems, and warnings.
+
+7. REVIEW RESULTS
+Outputs > Fit summary provides thermodynamic values for each sample, as well as a quick summary table for all of the thermodynamic parameters, as well as RMSE and R^2 values to show goodness of fit for the fitted curves. Outputs > Fit plots displays plots of the raw data (blue dots) and fit curve (red curve) to inspect the raw and fit curves, as well as the residual behavior. Outputs > van't Hoff displays a 1/Tm vs ln(Ct) plot for duplex systems to check for a 2-state system. Inspect residuals, fitted temperature ranges, and the reasonableness of parameters.
+
+8. FIND SAVED FILES
+The output folder (named or selected in the input section) contains the combined fit summary, experiment-specific per-cell files and figures, and an analysis-inputs CSV. The input file records model choices, starting parameter guesses, bounds, and each cell's selected and actual fitted temperature limits. Imported data files do not replace the original instrument exports.
+
+9. TROUBLESHOOTING
+- No cells detected: Check that the imported table contains valid temperature/absorbance pairs and rerun Read cells from CSV.
+- A temperature column appears as a melt curve: Use the latest importer and verify that the source file has alternating or explicitly labeled temperature/absorbance columns.
+- Blank-range warning: Check whether the blank temperature range covers the sample adequately. Small endpoint mismatches are tolerated; larger mismatches must be corrected.
+- Fit fails: Review the selected temperature window, number of points, sequence/model choices, concentration assumptions, and initial parameter guesses.
+- Missing van't Hoff plot: This analysis only applies to duplex models. Hairpin models do not use the Van't Hoff analysis.
+- GUI appears too small: Resize the window or use the page and per-cell scrollbars. The opening dimensions are intentionally compact.
