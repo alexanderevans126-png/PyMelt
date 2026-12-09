@@ -10,6 +10,8 @@ PyMelt (EvansPyMelt) is a Python-based software package designed to simplify the
 
 PyMelt uses nonlinear curve fitting to estimate thermodynamic parameters from temperature-dependent absorbance measurements for nucleic acid hairpins and duplexes.
 
+A test data document (JWTH_TestData.prn) is available for first time use.
+
 ## Download and installation
 
 Standalone applications are available on the [GitHub Releases page](../../releases).
@@ -19,7 +21,7 @@ Standalone applications are available on the [GitHub Releases page](../../releas
 | Windows | `PyMelt.exe` | Windows 64-bit build |
 | macOS | `PyMelt_macOS_ARM64.zip` | Apple Silicon (M-series) Macs |
 
-**Windows:** Download the executable and double-click it to launch PyMelt.
+**Windows:** Download the executable from the releases and double-click it to launch PyMelt.
 
 **macOS:** Download and extract the ZIP archive, then open `PyMelt.app`. The ARM64 build is intended for Apple Silicon Macs, not Intel Macs.
 
