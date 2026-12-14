@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="PyMelt_logo.png" alt="PyMelt logo" width="220">
+  <img src="PyMelt_logo_v2.png" alt="PyMelt logo" width="220">
 </p>
 
 # PyMelt
